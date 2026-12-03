@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T06:33:24Z",
+  "updated_at": "2026-12-03T10:59:37Z",
   "channels": {
     "615a4035c8c1d14e83366946": {
       "id": "615a4035c8c1d14e83366946",
@@ -1509,8 +1509,8 @@
       "title": "孤岛车谈",
       "author": "孤岛车谈",
       "image": "https://bts-image.xyzcdn.net/aHR0cHM6Ly9mZGZzLnhtY2RuLmNvbS9zdG9yYWdlcy9iYWUxLWF1ZGlvZnJlZWhpZ2hxcHMvM0UvRkQvQ01Db09TUUZIX284QUFHN0VBRGxXblMtLmpwZWc=.jpeg@small",
-      "last_checked_at": "2026-12-02T06:33:24Z",
-      "last_success_at": "2026-12-02T06:33:24Z",
+      "last_checked_at": "2026-12-03T10:59:37Z",
+      "last_success_at": "2026-12-03T10:59:37Z",
       "last_error": null,
       "consecutive_failures": 0
     },
@@ -1519,7 +1519,7 @@
       "episodes": [
         {
           "id": "6b09c38d490afb36cf55c6c9",
-          "title": "153 ✪ 从互联网到线下连锁：一家上市公司的二次创业——用信任破局复杂服务",
+          "title": "153 ✪ 轻医美是暴利生意吗？",
           "url": "https://www.xiaoyuzhoufm.com/episode/6b09c38d490afb36cf55c6c9",
           "published_at": "2026-11-27T22:00:00.000Z",
           "duration_seconds": 5990
@@ -2594,14 +2594,21 @@
       "title": "疯投圈",
       "author": "黄海、Rio",
       "image": "https://bts-image.xyzcdn.net/aHR0cHM6Ly9jcmF6eS5jYXBpdGFsL2Fzc2V0cy9pY29uLXNxdWFyZS1ub3JtYWwtZGFyay1jbkA0eC5wbmc=.png@small",
-      "last_checked_at": "2026-12-02T06:33:24Z",
-      "last_success_at": "2026-12-02T06:33:24Z",
+      "last_checked_at": "2026-12-03T10:59:37Z",
+      "last_success_at": "2026-12-03T10:59:37Z",
       "last_error": null,
       "consecutive_failures": 0
     },
     "61358d971c5d56efe5bcb5d2": {
       "id": "61358d971c5d56efe5bcb5d2",
       "episodes": [
+        {
+          "id": "6b101de78b841ef58e5151b6",
+          "title": "279.要有阵地意识，不要有领地意识丨从张楠卸任聊起",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b101de78b841ef58e5151b6",
+          "published_at": "2026-12-02T13:38:02.705Z",
+          "duration_seconds": 3063
+        },
         {
           "id": "6af316b6b4a4e20202f7cbd2",
           "title": "278.在红果做AI漫剧的人，是骆驼祥子吗？一个人、16亿播放、七位数收入",
@@ -4610,8 +4617,8 @@
       "title": "乱翻书",
       "author": "乱局",
       "image": "https://image.xyzcdn.net/FqqQkG2Api63iYHz38DWlnFdR-1y.jpg@small",
-      "last_checked_at": "2026-12-02T06:33:24Z",
-      "last_success_at": "2026-12-02T06:33:24Z",
+      "last_checked_at": "2026-12-03T10:59:37Z",
+      "last_success_at": "2026-12-03T10:59:37Z",
       "last_error": null,
       "consecutive_failures": 0
     }
