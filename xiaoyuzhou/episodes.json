@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T23:53:53Z",
+  "updated_at": "2026-12-11T02:20:45Z",
   "channels": {
     "615a4035c8c1d14e83366946": {
       "id": "615a4035c8c1d14e83366946",
@@ -1509,8 +1509,8 @@
       "title": "孤岛车谈",
       "author": "孤岛车谈",
       "image": "https://bts-image.xyzcdn.net/aHR0cHM6Ly9mZGZzLnhtY2RuLmNvbS9zdG9yYWdlcy9iYWUxLWF1ZGlvZnJlZWhpZ2hxcHMvM0UvRkQvQ01Db09TUUZIX284QUFHN0VBRGxXblMtLmpwZWc=.jpeg@small",
-      "last_checked_at": "2026-12-09T23:53:53Z",
-      "last_success_at": "2026-12-09T23:53:53Z",
+      "last_checked_at": "2026-12-11T02:20:45Z",
+      "last_success_at": "2026-12-11T02:20:45Z",
       "last_error": null,
       "consecutive_failures": 0
     },
@@ -2594,14 +2594,21 @@
       "title": "疯投圈",
       "author": "黄海、Rio",
       "image": "https://bts-image.xyzcdn.net/aHR0cHM6Ly9jcmF6eS5jYXBpdGFsL2Fzc2V0cy9pY29uLXNxdWFyZS1ub3JtYWwtZGFyay1jbkA0eC5wbmc=.png@small",
-      "last_checked_at": "2026-12-09T23:53:53Z",
-      "last_success_at": "2026-12-09T23:53:53Z",
+      "last_checked_at": "2026-12-11T02:20:45Z",
+      "last_success_at": "2026-12-11T02:20:45Z",
       "last_error": null,
       "consecutive_failures": 0
     },
     "61358d971c5d56efe5bcb5d2": {
       "id": "61358d971c5d56efe5bcb5d2",
       "episodes": [
+        {
+          "id": "6b1a8afb8b841ef58e5e6d18",
+          "title": "如果只剩一张 GPU，你给谁？｜逐句解读字节跳动架构调整 丨字节跳动 第9集",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b1a8afb8b841ef58e5e6d18",
+          "published_at": "2026-12-10T11:36:07.283Z",
+          "duration_seconds": 7460
+        },
         {
           "id": "6b1821a48b841ef58e5b67cb",
           "title": "281.都2027年了，汽车博主还好做吗？",
@@ -4631,8 +4638,8 @@
       "title": "乱翻书",
       "author": "乱局",
       "image": "https://image.xyzcdn.net/FqqQkG2Api63iYHz38DWlnFdR-1y.jpg@small",
-      "last_checked_at": "2026-12-09T23:53:53Z",
-      "last_success_at": "2026-12-09T23:53:53Z",
+      "last_checked_at": "2026-12-11T02:20:45Z",
+      "last_success_at": "2026-12-11T02:20:45Z",
       "last_error": null,
       "consecutive_failures": 0
     }
