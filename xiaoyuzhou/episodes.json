@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T00:32:13Z",
+  "updated_at": "2026-12-15T06:09:14Z",
   "channels": {
     "615a4035c8c1d14e83366946": {
       "id": "615a4035c8c1d14e83366946",
@@ -1509,14 +1509,21 @@
       "title": "孤岛车谈",
       "author": "孤岛车谈",
       "image": "https://bts-image.xyzcdn.net/aHR0cHM6Ly9mZGZzLnhtY2RuLmNvbS9zdG9yYWdlcy9iYWUxLWF1ZGlvZnJlZWhpZ2hxcHMvM0UvRkQvQ01Db09TUUZIX284QUFHN0VBRGxXblMtLmpwZWc=.jpeg@small",
-      "last_checked_at": "2026-12-14T00:32:13Z",
-      "last_success_at": "2026-12-14T00:32:13Z",
+      "last_checked_at": "2026-12-15T06:09:14Z",
+      "last_success_at": "2026-12-15T06:09:14Z",
       "last_error": null,
       "consecutive_failures": 0
     },
     "5e280faf418a84a0461fbd39": {
       "id": "5e280faf418a84a0461fbd39",
       "episodes": [
+        {
+          "id": "6b2027e844b1f56b10170a40",
+          "title": "154 ✪ 城市商业新机遇",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b2027e844b1f56b10170a40",
+          "published_at": "2026-12-14T22:00:00.000Z",
+          "duration_seconds": 4821
+        },
         {
           "id": "6b09c38d490afb36cf55c6c9",
           "title": "153 ✪ 轻医美是暴利生意吗？",
@@ -2594,14 +2601,21 @@
       "title": "疯投圈",
       "author": "黄海、Rio",
       "image": "https://bts-image.xyzcdn.net/aHR0cHM6Ly9jcmF6eS5jYXBpdGFsL2Fzc2V0cy9pY29uLXNxdWFyZS1ub3JtYWwtZGFyay1jbkA0eC5wbmc=.png@small",
-      "last_checked_at": "2026-12-14T00:32:13Z",
-      "last_success_at": "2026-12-14T00:32:13Z",
+      "last_checked_at": "2026-12-15T06:09:14Z",
+      "last_success_at": "2026-12-15T06:09:14Z",
       "last_error": null,
       "consecutive_failures": 0
     },
     "61358d971c5d56efe5bcb5d2": {
       "id": "61358d971c5d56efe5bcb5d2",
       "episodes": [
+        {
+          "id": "6b20ad921cf81347ed92befa",
+          "title": "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b20ad921cf81347ed92befa",
+          "published_at": "2026-12-15T03:08:01.825Z",
+          "duration_seconds": 2405
+        },
         {
           "id": "6b1d0ad71cf81347ed8e65c2",
           "title": "291.赶上一个大时代，然后呢？",
@@ -4645,8 +4659,8 @@
       "title": "乱翻书",
       "author": "乱局",
       "image": "https://image.xyzcdn.net/FqqQkG2Api63iYHz38DWlnFdR-1y.jpg@small",
-      "last_checked_at": "2026-12-14T00:32:13Z",
-      "last_success_at": "2026-12-14T00:32:13Z",
+      "last_checked_at": "2026-12-15T06:09:14Z",
+      "last_success_at": "2026-12-15T06:09:14Z",
       "last_error": null,
       "consecutive_failures": 0
     }
